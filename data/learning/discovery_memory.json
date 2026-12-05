@@ -359,7 +359,7 @@
       "unique_jobs": 2
     },
     "affirm": {
-      "consecutive_zero_new": 0,
+      "consecutive_zero_new": 1,
       "cooldown_remaining": 0,
       "display": "Affirm",
       "effort": "full",
@@ -377,13 +377,9 @@
         "8222697003"
       ],
       "last_new_job": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "new_jobs": 10,
       "recent": [
-        {
-          "new": 1,
-          "qualified": 2
-        },
         {
           "new": 0,
           "qualified": 2
@@ -391,12 +387,16 @@
         {
           "new": 1,
           "qualified": 3
+        },
+        {
+          "new": 0,
+          "qualified": 2
         }
       ],
-      "recent_novelty_rate": 0.2857,
-      "repeat_jobs": 155,
+      "recent_novelty_rate": 0.1429,
+      "repeat_jobs": 157,
       "revisit_due": false,
-      "runs_seen": 64,
+      "runs_seen": 65,
       "sources": [
         "greenhouse"
       ],
@@ -501,8 +501,34 @@
       ],
       "unique_jobs": 5
     },
+    "boeing": {
+      "consecutive_zero_new": 0,
+      "cooldown_remaining": 0,
+      "display": "Boeing",
+      "effort": "full",
+      "known_job_ids": [
+        "jr2026528152"
+      ],
+      "last_new_job": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "new_jobs": 1,
+      "recent": [
+        {
+          "new": 1,
+          "qualified": 1
+        }
+      ],
+      "recent_novelty_rate": 1.0,
+      "repeat_jobs": 0,
+      "revisit_due": false,
+      "runs_seen": 1,
+      "sources": [
+        "company_career"
+      ],
+      "unique_jobs": 1
+    },
     "booz allen hamilton": {
-      "consecutive_zero_new": 1,
+      "consecutive_zero_new": 2,
       "cooldown_remaining": 0,
       "display": "Booz Allen Hamilton",
       "effort": "full",
@@ -553,13 +579,9 @@
         "r0254601"
       ],
       "last_new_job": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "new_jobs": 40,
       "recent": [
-        {
-          "new": 0,
-          "qualified": 1
-        },
         {
           "new": 1,
           "qualified": 2
@@ -567,12 +589,16 @@
         {
           "new": 0,
           "qualified": 2
+        },
+        {
+          "new": 0,
+          "qualified": 2
         }
       ],
-      "recent_novelty_rate": 0.2,
-      "repeat_jobs": 505,
+      "recent_novelty_rate": 0.1667,
+      "repeat_jobs": 507,
       "revisit_due": false,
-      "runs_seen": 71,
+      "runs_seen": 72,
       "sources": [
         "workday"
       ],
@@ -781,18 +807,19 @@
       "unique_jobs": 3
     },
     "flexport": {
-      "consecutive_zero_new": 13,
-      "cooldown_remaining": 1,
+      "consecutive_zero_new": 0,
+      "cooldown_remaining": 0,
       "display": "Flexport",
-      "effort": "monitor",
+      "effort": "full",
       "known_job_ids": [
         "8326088",
         "8375179",
-        "8375181"
+        "8375181",
+        "8448613"
       ],
-      "last_new_job": "2026-11-11",
-      "last_seen": "2026-11-24",
-      "new_jobs": 3,
+      "last_new_job": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "new_jobs": 4,
       "recent": [
         {
           "new": 0,
@@ -803,18 +830,18 @@
           "qualified": 2
         },
         {
-          "new": 0,
-          "qualified": 2
+          "new": 1,
+          "qualified": 1
         }
       ],
-      "recent_novelty_rate": 0.0,
+      "recent_novelty_rate": 0.2,
       "repeat_jobs": 39,
       "revisit_due": false,
-      "runs_seen": 28,
+      "runs_seen": 29,
       "sources": [
         "greenhouse"
       ],
-      "unique_jobs": 3
+      "unique_jobs": 4
     },
     "ford motor": {
       "consecutive_zero_new": 0,
@@ -1061,7 +1088,7 @@
       "unique_jobs": 5
     },
     "nvidia": {
-      "consecutive_zero_new": 0,
+      "consecutive_zero_new": 1,
       "cooldown_remaining": 0,
       "display": "NVIDIA",
       "effort": "full",
@@ -1083,13 +1110,9 @@
         "jr2029531"
       ],
       "last_new_job": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "new_jobs": 15,
       "recent": [
-        {
-          "new": 0,
-          "qualified": 5
-        },
         {
           "new": 1,
           "qualified": 7
@@ -1097,12 +1120,16 @@
         {
           "new": 1,
           "qualified": 8
+        },
+        {
+          "new": 0,
+          "qualified": 7
         }
       ],
-      "recent_novelty_rate": 0.1,
-      "repeat_jobs": 174,
+      "recent_novelty_rate": 0.0909,
+      "repeat_jobs": 181,
       "revisit_due": false,
-      "runs_seen": 63,
+      "runs_seen": 64,
       "sources": [
         "workday"
       ],
@@ -1151,10 +1178,10 @@
       "unique_jobs": 9
     },
     "robinhood": {
-      "consecutive_zero_new": 2,
-      "cooldown_remaining": 0,
+      "consecutive_zero_new": 3,
+      "cooldown_remaining": 2,
       "display": "Robinhood",
-      "effort": "full",
+      "effort": "monitor",
       "known_job_ids": [
         "8220757",
         "8258305",
@@ -1162,11 +1189,11 @@
         "8417735"
       ],
       "last_new_job": "2026-12-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "new_jobs": 4,
       "recent": [
         {
-          "new": 1,
+          "new": 0,
           "qualified": 1
         },
         {
@@ -1178,10 +1205,10 @@
           "qualified": 1
         }
       ],
-      "recent_novelty_rate": 0.3333,
-      "repeat_jobs": 36,
+      "recent_novelty_rate": 0.0,
+      "repeat_jobs": 37,
       "revisit_due": false,
-      "runs_seen": 35,
+      "runs_seen": 36,
       "sources": [
         "greenhouse"
       ],
@@ -1319,7 +1346,7 @@
       "unique_jobs": 2
     },
     "twitch": {
-      "consecutive_zero_new": 0,
+      "consecutive_zero_new": 1,
       "cooldown_remaining": 0,
       "display": "Twitch",
       "effort": "full",
@@ -1336,7 +1363,7 @@
         "8971865002"
       ],
       "last_new_job": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "new_jobs": 10,
       "recent": [
         {
@@ -1344,25 +1371,25 @@
           "qualified": 1
         },
         {
-          "new": 0,
+          "new": 1,
           "qualified": 1
         },
         {
-          "new": 1,
+          "new": 0,
           "qualified": 1
         }
       ],
       "recent_novelty_rate": 0.3333,
-      "repeat_jobs": 98,
+      "repeat_jobs": 99,
       "revisit_due": false,
-      "runs_seen": 52,
+      "runs_seen": 53,
       "sources": [
         "greenhouse"
       ],
       "unique_jobs": 10
     },
     "visa": {
-      "consecutive_zero_new": 0,
+      "consecutive_zero_new": 1,
       "cooldown_remaining": 0,
       "display": "Visa",
       "effort": "full",
@@ -1381,7 +1408,7 @@
         "ref091284w"
       ],
       "last_new_job": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "new_jobs": 12,
       "recent": [
         {
@@ -1389,18 +1416,18 @@
           "qualified": 1
         },
         {
-          "new": 0,
-          "qualified": 1
+          "new": 1,
+          "qualified": 2
         },
         {
-          "new": 1,
+          "new": 0,
           "qualified": 2
         }
       ],
-      "recent_novelty_rate": 0.25,
-      "repeat_jobs": 91,
+      "recent_novelty_rate": 0.2,
+      "repeat_jobs": 93,
       "revisit_due": false,
-      "runs_seen": 14,
+      "runs_seen": 15,
       "sources": [
         "workday"
       ],
@@ -1442,15 +1469,6 @@
     }
   },
   "runs": [
-    {
-      "new_jobs": 2,
-      "novelty_change": 0.037,
-      "novelty_rate": 0.037,
-      "previous_novelty_rate": 0.0,
-      "qualified": 54,
-      "repeat_jobs": 52,
-      "run_id": "2026-11-04T19:02:56Z"
-    },
     {
       "new_jobs": 1,
       "novelty_change": -0.0162,
@@ -1711,6 +1729,15 @@
       "qualified": 17,
       "repeat_jobs": 13,
       "run_id": "2026-12-04T20:04:20Z"
+    },
+    {
+      "new_jobs": 2,
+      "novelty_change": -0.1177,
+      "novelty_rate": 0.1176,
+      "previous_novelty_rate": 0.2353,
+      "qualified": 17,
+      "repeat_jobs": 15,
+      "run_id": "2026-12-05T19:40:32Z"
     }
   ],
   "sources": {
@@ -1746,18 +1773,19 @@
     "company_career": {
       "company_keys": [
         "at and t",
+        "boeing",
         "capital one",
         "ford motor"
       ],
       "discovered": 0,
-      "last_success": "2026-12-02",
-      "new_companies": 3,
-      "new_jobs": 10,
-      "qualified": 10,
+      "last_success": "2026-12-05",
+      "new_companies": 4,
+      "new_jobs": 11,
+      "qualified": 11,
       "recent": [
         {
-          "new": 4,
-          "qualified": 4
+          "new": 1,
+          "qualified": 1
         },
         {
           "new": 1,
@@ -1770,8 +1798,8 @@
       ],
       "recent_novelty_rate": 1.0,
       "repeat_jobs": 0,
-      "runs": 6,
-      "unique_companies": 3
+      "runs": 7,
+      "unique_companies": 4
     },
     "greenhouse": {
       "company_keys": [
@@ -1798,15 +1826,11 @@
         "twitch"
       ],
       "discovered": 0,
-      "last_success": "2026-12-04",
+      "last_success": "2026-12-05",
       "new_companies": 15,
-      "new_jobs": 60,
-      "qualified": 746,
+      "new_jobs": 61,
+      "qualified": 751,
       "recent": [
-        {
-          "new": 2,
-          "qualified": 3
-        },
         {
           "new": 0,
           "qualified": 3
@@ -1814,11 +1838,15 @@
         {
           "new": 2,
           "qualified": 5
+        },
+        {
+          "new": 1,
+          "qualified": 5
         }
       ],
-      "recent_novelty_rate": 0.3636,
-      "repeat_jobs": 686,
-      "runs": 72,
+      "recent_novelty_rate": 0.2308,
+      "repeat_jobs": 690,
+      "runs": 73,
       "unique_companies": 21
     },
     "lever": {
@@ -1857,15 +1885,11 @@
         "zekelman"
       ],
       "discovered": 0,
-      "last_success": "2026-12-04",
+      "last_success": "2026-12-05",
       "new_companies": 3,
       "new_jobs": 69,
-      "qualified": 840,
+      "qualified": 851,
       "recent": [
-        {
-          "new": 0,
-          "qualified": 7
-        },
         {
           "new": 2,
           "qualified": 10
@@ -1873,11 +1897,15 @@
         {
           "new": 2,
           "qualified": 12
+        },
+        {
+          "new": 0,
+          "qualified": 11
         }
       ],
-      "recent_novelty_rate": 0.1379,
-      "repeat_jobs": 771,
-      "runs": 71,
+      "recent_novelty_rate": 0.1212,
+      "repeat_jobs": 782,
+      "runs": 72,
       "unique_companies": 4
     }
   },
@@ -1933,21 +1961,22 @@
       "source": "ashby"
     },
     "career_page_fallback": {
-      "companies": 3,
+      "companies": 4,
       "company_keys": [
         "at and t",
+        "boeing",
         "capital one",
         "ford motor"
       ],
       "discovered": 0,
-      "last_used": "2026-12-02",
-      "new_companies": 3,
-      "new_jobs": 10,
-      "qualified": 10,
+      "last_used": "2026-12-05",
+      "new_companies": 4,
+      "new_jobs": 11,
+      "qualified": 11,
       "recent": [
         {
-          "new": 4,
-          "qualified": 4
+          "new": 1,
+          "qualified": 1
         },
         {
           "new": 1,
@@ -1960,7 +1989,7 @@
       ],
       "recent_novelty_rate": 1.0,
       "repeat_jobs": 0,
-      "runs": 6,
+      "runs": 7,
       "source": "company_career"
     },
     "greenhouse_configured": {
@@ -1985,15 +2014,11 @@
         "twitch"
       ],
       "discovered": 0,
-      "last_used": "2026-12-04",
+      "last_used": "2026-12-05",
       "new_companies": 11,
-      "new_jobs": 53,
-      "qualified": 731,
+      "new_jobs": 54,
+      "qualified": 736,
       "recent": [
-        {
-          "new": 2,
-          "qualified": 3
-        },
         {
           "new": 0,
           "qualified": 3
@@ -2001,11 +2026,15 @@
         {
           "new": 2,
           "qualified": 5
+        },
+        {
+          "new": 1,
+          "qualified": 5
         }
       ],
-      "recent_novelty_rate": 0.3636,
-      "repeat_jobs": 678,
-      "runs": 72,
+      "recent_novelty_rate": 0.2308,
+      "repeat_jobs": 682,
+      "runs": 73,
       "source": "greenhouse"
     },
     "greenhouse_global_index": {
@@ -2077,15 +2106,11 @@
         "visa"
       ],
       "discovered": 0,
-      "last_used": "2026-12-04",
+      "last_used": "2026-12-05",
       "new_companies": 2,
       "new_jobs": 67,
-      "qualified": 837,
+      "qualified": 848,
       "recent": [
-        {
-          "new": 0,
-          "qualified": 7
-        },
         {
           "new": 2,
           "qualified": 10
@@ -2093,11 +2118,15 @@
         {
           "new": 2,
           "qualified": 12
+        },
+        {
+          "new": 0,
+          "qualified": 11
         }
       ],
-      "recent_novelty_rate": 0.1379,
-      "repeat_jobs": 770,
-      "runs": 71,
+      "recent_novelty_rate": 0.1212,
+      "repeat_jobs": 781,
+      "runs": 72,
       "source": "workday"
     },
     "workday_global_index": {
@@ -2130,6 +2159,6 @@
       "source": "workday"
     }
   },
-  "updated_at": "2026-12-04T20:10:35Z",
+  "updated_at": "2026-12-05T19:46:33Z",
   "version": 1
 }
