@@ -538,10 +538,10 @@
       "unique_jobs": 3
     },
     "booz allen hamilton": {
-      "consecutive_zero_new": 10,
-      "cooldown_remaining": 1,
+      "consecutive_zero_new": 11,
+      "cooldown_remaining": 0,
       "display": "Booz Allen Hamilton",
-      "effort": "monitor",
+      "effort": "full",
       "known_job_ids": [
         "r0240412",
         "r0242700",
@@ -593,7 +593,7 @@
         "r0255712"
       ],
       "last_new_job": "2026-12-21",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "new_jobs": 44,
       "recent": [
         {
@@ -610,9 +610,9 @@
         }
       ],
       "recent_novelty_rate": 0.0,
-      "repeat_jobs": 590,
-      "revisit_due": false,
-      "runs_seen": 97,
+      "repeat_jobs": 591,
+      "revisit_due": true,
+      "runs_seen": 98,
       "sources": [
         "workday"
       ],
@@ -727,10 +727,10 @@
       "unique_jobs": 2
     },
     "chime": {
-      "consecutive_zero_new": 8,
-      "cooldown_remaining": 0,
+      "consecutive_zero_new": 9,
+      "cooldown_remaining": 2,
       "display": "Chime",
-      "effort": "full",
+      "effort": "monitor",
       "known_job_ids": [
         "8662237002",
         "8859182002",
@@ -738,7 +738,7 @@
         "8922481002"
       ],
       "last_new_job": "2026-12-23",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "new_jobs": 4,
       "recent": [
         {
@@ -755,9 +755,9 @@
         }
       ],
       "recent_novelty_rate": 0.0,
-      "repeat_jobs": 55,
-      "revisit_due": true,
-      "runs_seen": 45,
+      "repeat_jobs": 56,
+      "revisit_due": false,
+      "runs_seen": 46,
       "sources": [
         "greenhouse"
       ],
@@ -881,36 +881,38 @@
       "display": "Ford Motor Company",
       "effort": "full",
       "known_job_ids": [
+        "71592",
         "72152",
         "72155",
         "72859",
+        "74593",
         "74610"
       ],
-      "last_new_job": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "new_jobs": 4,
+      "last_new_job": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "new_jobs": 6,
       "recent": [
+        {
+          "new": 1,
+          "qualified": 1
+        },
+        {
+          "new": 1,
+          "qualified": 1
+        },
         {
           "new": 2,
           "qualified": 2
-        },
-        {
-          "new": 1,
-          "qualified": 1
-        },
-        {
-          "new": 1,
-          "qualified": 1
         }
       ],
       "recent_novelty_rate": 1.0,
       "repeat_jobs": 0,
       "revisit_due": false,
-      "runs_seen": 3,
+      "runs_seen": 4,
       "sources": [
         "company_career"
       ],
-      "unique_jobs": 4
+      "unique_jobs": 6
     },
     "iambic therapeutics": {
       "consecutive_zero_new": 0,
@@ -1117,7 +1119,7 @@
       "unique_jobs": 5
     },
     "nuro": {
-      "consecutive_zero_new": 0,
+      "consecutive_zero_new": 1,
       "cooldown_remaining": 0,
       "display": "Nuro",
       "effort": "full",
@@ -1130,7 +1132,7 @@
         "8470421"
       ],
       "last_new_job": "2026-12-31",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "new_jobs": 4,
       "recent": [
         {
@@ -1138,18 +1140,18 @@
           "qualified": 1
         },
         {
-          "new": 0,
+          "new": 1,
           "qualified": 1
         },
         {
-          "new": 1,
+          "new": 0,
           "qualified": 1
         }
       ],
       "recent_novelty_rate": 0.3333,
-      "repeat_jobs": 65,
+      "repeat_jobs": 66,
       "revisit_due": false,
-      "runs_seen": 42,
+      "runs_seen": 43,
       "sources": [
         "greenhouse"
       ],
@@ -1284,7 +1286,7 @@
       "unique_jobs": 1
     },
     "robinhood": {
-      "consecutive_zero_new": 1,
+      "consecutive_zero_new": 2,
       "cooldown_remaining": 0,
       "display": "Robinhood",
       "effort": "full",
@@ -1307,13 +1309,9 @@
         "8486080"
       ],
       "last_new_job": "2026-12-30",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "new_jobs": 16,
       "recent": [
-        {
-          "new": 0,
-          "qualified": 2
-        },
         {
           "new": 1,
           "qualified": 1
@@ -1321,12 +1319,16 @@
         {
           "new": 0,
           "qualified": 1
+        },
+        {
+          "new": 0,
+          "qualified": 1
         }
       ],
-      "recent_novelty_rate": 0.25,
-      "repeat_jobs": 139,
+      "recent_novelty_rate": 0.3333,
+      "repeat_jobs": 140,
       "revisit_due": false,
-      "runs_seen": 61,
+      "runs_seen": 62,
       "sources": [
         "greenhouse"
       ],
@@ -1465,8 +1467,8 @@
       "unique_jobs": 3
     },
     "twitch": {
-      "consecutive_zero_new": 12,
-      "cooldown_remaining": 2,
+      "consecutive_zero_new": 13,
+      "cooldown_remaining": 1,
       "display": "Twitch",
       "effort": "monitor",
       "known_job_ids": [
@@ -1484,7 +1486,7 @@
         "8993679002"
       ],
       "last_new_job": "2026-12-19",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "new_jobs": 12,
       "recent": [
         {
@@ -1497,13 +1499,13 @@
         },
         {
           "new": 0,
-          "qualified": 2
+          "qualified": 1
         }
       ],
       "recent_novelty_rate": 0.0,
-      "repeat_jobs": 137,
+      "repeat_jobs": 138,
       "revisit_due": false,
-      "runs_seen": 79,
+      "runs_seen": 80,
       "sources": [
         "greenhouse"
       ],
@@ -1591,15 +1593,6 @@
     }
   },
   "runs": [
-    {
-      "new_jobs": 3,
-      "novelty_change": -0.0606,
-      "novelty_rate": 0.2727,
-      "previous_novelty_rate": 0.3333,
-      "qualified": 11,
-      "repeat_jobs": 8,
-      "run_id": "2026-12-02T09:44:53Z"
-    },
     {
       "new_jobs": 2,
       "novelty_change": -0.1189,
@@ -1860,6 +1853,15 @@
       "qualified": 7,
       "repeat_jobs": 5,
       "run_id": "2026-12-31T19:14:48Z"
+    },
+    {
+      "new_jobs": 2,
+      "novelty_change": 0.0,
+      "novelty_rate": 0.2857,
+      "previous_novelty_rate": 0.2857,
+      "qualified": 7,
+      "repeat_jobs": 5,
+      "run_id": "2027-01-01T19:13:31Z"
     }
   ],
   "sources": {
@@ -1900,10 +1902,10 @@
         "ford motor"
       ],
       "discovered": 0,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "new_companies": 4,
-      "new_jobs": 13,
-      "qualified": 13,
+      "new_jobs": 15,
+      "qualified": 15,
       "recent": [
         {
           "new": 1,
@@ -1914,13 +1916,13 @@
           "qualified": 1
         },
         {
-          "new": 1,
-          "qualified": 1
+          "new": 2,
+          "qualified": 2
         }
       ],
       "recent_novelty_rate": 1.0,
       "repeat_jobs": 0,
-      "runs": 9,
+      "runs": 10,
       "unique_companies": 4
     },
     "greenhouse": {
@@ -1950,15 +1952,11 @@
         "twitch"
       ],
       "discovered": 0,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "new_companies": 17,
       "new_jobs": 88,
-      "qualified": 1062,
+      "qualified": 1066,
       "recent": [
-        {
-          "new": 0,
-          "qualified": 7
-        },
         {
           "new": 1,
           "qualified": 7
@@ -1966,11 +1964,15 @@
         {
           "new": 1,
           "qualified": 5
+        },
+        {
+          "new": 0,
+          "qualified": 4
         }
       ],
-      "recent_novelty_rate": 0.1053,
-      "repeat_jobs": 974,
-      "runs": 99,
+      "recent_novelty_rate": 0.125,
+      "repeat_jobs": 978,
+      "runs": 100,
       "unique_companies": 23
     },
     "lever": {
@@ -2010,10 +2012,10 @@
         "zekelman"
       ],
       "discovered": 0,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "new_companies": 4,
       "new_jobs": 78,
-      "qualified": 1034,
+      "qualified": 1035,
       "recent": [
         {
           "new": 0,
@@ -2029,8 +2031,8 @@
         }
       ],
       "recent_novelty_rate": 0.0,
-      "repeat_jobs": 956,
-      "runs": 98,
+      "repeat_jobs": 957,
+      "runs": 99,
       "unique_companies": 5
     }
   },
@@ -2094,10 +2096,10 @@
         "ford motor"
       ],
       "discovered": 0,
-      "last_used": "2026-12-31",
+      "last_used": "2027-01-01",
       "new_companies": 4,
-      "new_jobs": 13,
-      "qualified": 13,
+      "new_jobs": 15,
+      "qualified": 15,
       "recent": [
         {
           "new": 1,
@@ -2108,13 +2110,13 @@
           "qualified": 1
         },
         {
-          "new": 1,
-          "qualified": 1
+          "new": 2,
+          "qualified": 2
         }
       ],
       "recent_novelty_rate": 1.0,
       "repeat_jobs": 0,
-      "runs": 9,
+      "runs": 10,
       "source": "company_career"
     },
     "greenhouse_configured": {
@@ -2141,15 +2143,11 @@
         "twitch"
       ],
       "discovered": 0,
-      "last_used": "2026-12-31",
+      "last_used": "2027-01-01",
       "new_companies": 13,
       "new_jobs": 81,
-      "qualified": 1047,
+      "qualified": 1051,
       "recent": [
-        {
-          "new": 0,
-          "qualified": 7
-        },
         {
           "new": 1,
           "qualified": 7
@@ -2157,11 +2155,15 @@
         {
           "new": 1,
           "qualified": 5
+        },
+        {
+          "new": 0,
+          "qualified": 4
         }
       ],
-      "recent_novelty_rate": 0.1053,
-      "repeat_jobs": 966,
-      "runs": 99,
+      "recent_novelty_rate": 0.125,
+      "repeat_jobs": 970,
+      "runs": 100,
       "source": "greenhouse"
     },
     "greenhouse_global_index": {
@@ -2234,10 +2236,10 @@
         "visa"
       ],
       "discovered": 0,
-      "last_used": "2026-12-31",
+      "last_used": "2027-01-01",
       "new_companies": 3,
       "new_jobs": 76,
-      "qualified": 1031,
+      "qualified": 1032,
       "recent": [
         {
           "new": 0,
@@ -2253,8 +2255,8 @@
         }
       ],
       "recent_novelty_rate": 0.0,
-      "repeat_jobs": 955,
-      "runs": 98,
+      "repeat_jobs": 956,
+      "runs": 99,
       "source": "workday"
     },
     "workday_global_index": {
@@ -2287,6 +2289,6 @@
       "source": "workday"
     }
   },
-  "updated_at": "2026-12-31T19:20:01Z",
+  "updated_at": "2027-01-01T19:19:02Z",
   "version": 1
 }
